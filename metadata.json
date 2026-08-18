@@ -1,0 +1,6 @@
+{
+  "name": "Booklet Imposition Studio",
+  "description": "Transform PDFs and DOCX documents into print-ready saddle-stitched booklets with automatic 2-up imposition, creep compensation, gutter controls, bleed handling, and interactive folding previews.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
